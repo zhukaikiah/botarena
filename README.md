@@ -1,8 +1,8 @@
 [make.fun bounty](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
 
-![make.fun](https://make.fun/badge/build-botarena-a-replayable-duel-arena-99ce2e6b.svg)
-![rank](https://make.fun/badge/build-botarena-a-replayable-duel-arena-99ce2e6b/zhukaikiah/botarena/rank.svg)
-![reward](https://make.fun/badge/build-botarena-a-replayable-duel-arena-99ce2e6b/zhukaikiah/botarena/reward.svg)
+![make.fun](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)
+![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/zhukaikiah/botarena/rank.svg)
+![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/zhukaikiah/botarena/reward.svg)
 
 # BotArena — a replayable duel arena for autonomous bots
 
